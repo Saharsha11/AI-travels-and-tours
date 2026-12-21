@@ -23,14 +23,9 @@ export function HeritageGridSection() {
               </ImageReveal>
 
               <div className="flex flex-1 flex-col p-6">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-1.5 text-xs font-semibold text-brick">
-                    <MapPin className="h-3.5 w-3.5" />
-                    <div>{site.location}</div>
-                  </div>
-                  <div className="rounded-full bg-gold/15 px-2.5 py-0.5 text-[11px] font-semibold text-brick">
-                    {site.eraOrStatus}
-                  </div>
+                <div className="flex items-center gap-1.5 text-xs font-semibold text-brick">
+                  <MapPin className="h-3.5 w-3.5" />
+                  <div>{site.location}</div>
                 </div>
 
                 <h2 className="mt-2 font-heading text-xl font-bold text-navy">

@@ -39,9 +39,6 @@ export function PackageCard({ pkg, index = 0 }: PackageCardProps) {
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
             />
-            <div className="absolute left-3.5 top-3.5 rounded-full bg-sunset px-3 py-1 text-xs font-semibold text-white shadow-sm">
-              {pkg.category}
-            </div>
             <motion.button
               type="button"
               onClick={() => setSaved((s) => !s)}
@@ -58,15 +55,20 @@ export function PackageCard({ pkg, index = 0 }: PackageCardProps) {
           </div>
 
           <div className="flex flex-1 flex-col p-5">
-            <div className="flex items-center gap-3 text-xs font-semibold text-navy/65">
-              <div className="inline-flex items-center gap-1 text-sky">
-                <Clock className="h-3.5 w-3.5" />
-                {pkg.duration}
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-navy/65">
+              <div className="flex items-center gap-3">
+                <div className="inline-flex items-center gap-1 text-sky">
+                  <Clock className="h-3.5 w-3.5" />
+                  {pkg.duration}
+                </div>
+                <div>&bull;</div>
+                <div className="inline-flex items-center gap-1 text-sunset">
+                  <Gauge className="h-3.5 w-3.5" />
+                  {pkg.difficulty}
+                </div>
               </div>
-              <div>&bull;</div>
-              <div className="inline-flex items-center gap-1 text-sunset">
-                <Gauge className="h-3.5 w-3.5" />
-                {pkg.difficulty}
+              <div className="rounded-full bg-sunset/10 px-2.5 py-0.5 text-[11px] font-semibold text-sunset">
+                {pkg.category}
               </div>
             </div>
 

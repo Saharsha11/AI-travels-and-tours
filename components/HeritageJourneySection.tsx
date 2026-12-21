@@ -82,7 +82,7 @@ export function HeritageJourneySection() {
             ref={trackRef}
             className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:flex lg:w-max lg:flex-row lg:gap-6"
           >
-            {HERITAGE_SITES.map((site, index) => (
+            {HERITAGE_SITES.map((site) => (
               <article
                 key={site.id}
                 className="flex flex-col overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-gold/25 lg:w-[340px] lg:shrink-0"
@@ -95,10 +95,6 @@ export function HeritageJourneySection() {
                     sizes="(max-width: 1024px) 100vw, 340px"
                     className="object-cover"
                   />
-                  <div className="absolute left-3 top-3 rounded-full bg-navy/85 px-3 py-1 text-xs font-semibold text-gold backdrop-blur-sm">
-                    {index < 9 ? `0${index + 1}` : index + 1} &bull;{" "}
-                    {site.eraOrStatus}
-                  </div>
                 </div>
 
                 <div className="flex flex-1 flex-col p-5">
